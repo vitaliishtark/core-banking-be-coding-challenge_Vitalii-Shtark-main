@@ -1,0 +1,29 @@
+{
+  "name": "transaction-pipeline",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Transaction screening and booking pipeline",
+  "main": "dist/main.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/main.js",
+    "dev": "tsx src/main.ts",
+    "test": "tsx --test test/*.test.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "local-server": "node local-server/start.js"
+  },
+  "devDependencies": {
+    "@types/luxon": "^3.7.6",
+    "@types/node": "^20.17.10",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "dependencies": {
+    "bytenode": "^1.5.7",
+    "decimal.js": "^10.6.0",
+    "luxon": "^3.7.2"
+  }
+}

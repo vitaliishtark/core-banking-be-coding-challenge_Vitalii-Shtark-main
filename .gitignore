@@ -1,0 +1,7 @@
+node_modules/
+dist/
+data/
+local-server/ledger.csv
+local-server/notifications.csv
+local-server/node_modules/
+.env
